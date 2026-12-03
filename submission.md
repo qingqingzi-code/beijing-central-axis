@@ -1,4 +1,4 @@
-# 课程作业 Issue 草稿
+# 课程作业 Issue 
 
 提交到[课程仓库 Issues](https://github.com/Jianghao/ucasmap/issues)，点击 **New Issue**。标题填写为 `2026-学号-沈思仪-北京中轴线的空间布局与游览建议`。部署后在无痕窗口验证作品链接，并填写以下正文。[课程提交规范](https://github.com/Jianghao/ucasmap/blob/gh-pages/docs/assignment-2026.md)
 
@@ -6,7 +6,7 @@
 
 - [在线访问地址（GitHub Pages）](https://qingqingzi-code.github.io/beijing-central-axis/)
 - [开源代码仓库（GitHub）](https://github.com/qingqingzi-code/beijing-central-axis)
-- 作者信息　沈思仪（网页署名 ShenSiyi，学号及学院或研究所待填）
+- 作者信息　沈思仪（网页署名 ShenSiyi，202628008410001及资源与环境学院）
 
 ## 2. 作品简介与科学问题
 
