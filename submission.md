@@ -4,8 +4,8 @@
 
 ## 1. 作品链接
 
-- 在线访问地址（GitHub Pages）　待填
-- 开源代码仓库（GitHub）　待填
+- [在线访问地址（GitHub Pages）](https://qingqingzi-code.github.io/beijing-central-axis/)
+- [开源代码仓库（GitHub）](https://github.com/qingqingzi-code/beijing-central-axis)
 - 作者信息　沈思仪（网页署名 ShenSiyi，学号及学院或研究所待填）
 
 ## 2. 作品简介与科学问题
@@ -43,7 +43,7 @@
 - [x] 7. 图题、图例、比例尺和来源已附，网页署名 ShenSiyi。
 - [x] 8. 详情支持点击，核验手机竖屏。
 - [x] 9. 已优化本地加载并检查控制台。
-- [ ] 10. 本地地址已验证，评审用公网 URL 和 GitHub 开源仓库待补。
+- [ ] 10. 作品已配置 GitHub Pages，作者用无痕窗口核验公网后勾选。
 
 
 

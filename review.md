@@ -13,7 +13,7 @@
 | 7. 辅助要素 | 主页与图题包含主题、区域和遗产年份。地图包含指北标、图例、动态比例尺、数据来源与年份，并在遗产地图与资料来源页署名 ShenSiyi。 |
 | 8. 移动与交互 | 核查桌面和 390×844 竖屏。分段、分类、坛庙配对、点位弹窗、列表、官方入口和复位均可操作。增强版检查了三维视角和夸张滑块、沿线动画、图片切换、历史节点、图文定位及减少动态效果。 |
 | 9. 性能与报错 | 底图坐标保留 6 位小数，使用 Canvas 渲染，15 个专题标记。桌面和手机控制台均为 0 条错误。图片采用 WebP 与缩略图，高程网格约 39 KB。在线与本地检查均可由 README 中的脚本复现。 |
-| 10. 公网与开源 | 本版本使用 [本地地址](http://127.0.0.1:8765/)。正式提交还需填写评审可访问的公网网址及 GitHub 开源仓库。 |
+| 10. 公网与开源 | 已配置 [GitHub Pages](https://qingqingzi-code.github.io/beijing-central-axis/) 和[公开源码仓库](https://github.com/qingqingzi-code/beijing-central-axis)。作者提交前请在无痕窗口复核。 |
 
 规范依据 [教师 10 项自查清单](https://github.com/Jianghao/ucasmap/blob/gh-pages/docs/checklist-10.md)。
 

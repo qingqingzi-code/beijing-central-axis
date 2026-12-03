@@ -24,6 +24,8 @@
 
 ## 公网评审与提交
 
+已配置[作品网站](https://qingqingzi-code.github.io/beijing-central-axis/)与[公开源码仓库](https://github.com/qingqingzi-code/beijing-central-axis)。
+
 1. 将源码包解压到公开 GitHub 仓库，保留 `dist/`、`scripts/`、`screenshots/` 和说明文件的目录结构。网页已署名 ShenSiyi。
 2. 在仓库 **Settings → Pages** 选择 **Deploy from a branch**，指定 `main` 分支和 `/(root)` 后保存。如果主分支名称不同，选择实际主分支。以 `https://用户名.github.io/仓库名/dist/` 作为作品链接。用无痕窗口打开该链接，实测遗产地图、三维入场、时空变化和游览建议。[GitHub Pages 发布源说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 3. 用[Issue 草稿](submission.md)填写作品的公网链接、公开仓库、作者信息、简介、截图、人工纠偏记录和 10 项自查。到[课程 Issues](https://github.com/Jianghao/ucasmap/issues)新建 Issue。标题格式为 `2026-学号-姓名-作品主题`。[课程作业规范](https://github.com/Jianghao/ucasmap/blob/gh-pages/docs/assignment-2026.md)
