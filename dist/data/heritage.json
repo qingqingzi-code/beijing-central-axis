@@ -1,0 +1,375 @@
+{
+  "author": "ShenSiyi",
+  "heritageYear": 2024,
+  "snapDate": "2026-12-03",
+  "groups": {
+    "palace": {
+      "label": "古代皇家宫苑建筑",
+      "short": "皇家宫苑",
+      "color": "#9c3026"
+    },
+    "rite": {
+      "label": "古代皇家祭祀建筑",
+      "short": "皇家祭祀",
+      "color": "#746019"
+    },
+    "civic": {
+      "label": "古代城市管理设施",
+      "short": "城市管理",
+      "color": "#1e6258"
+    },
+    "state": {
+      "label": "国家礼仪和公共建筑",
+      "short": "国家礼仪",
+      "color": "#3b5385"
+    },
+    "road": {
+      "label": "居中道路遗存",
+      "short": "道路遗存",
+      "color": "#6a4a75"
+    }
+  },
+  "regions": [
+    {
+      "id": "north",
+      "label": "北段",
+      "title": "钟鼓楼与什刹海",
+      "accent": "#1e6258",
+      "time": "约 1–2 小时",
+      "stops": [
+        1,
+        2
+      ],
+      "sequence": "钟鼓楼 → 万宁桥 → 什刹海",
+      "tip": "先看钟鼓报时的城市管理功能，再沿地安门外大街到万宁桥观察古桥与玉河。还有余裕时，到前海东岸散步。",
+      "arrival": "可从地铁什刹海站出发。",
+      "lead": 1
+    },
+    {
+      "id": "palace",
+      "label": "宫苑段",
+      "title": "故宫与景山",
+      "accent": "#9c3026",
+      "time": "约 4–5 小时",
+      "stops": [
+        8,
+        7,
+        4,
+        3
+      ],
+      "sequence": "午门入故宫 → 神武门出 → 景山",
+      "tip": "把故宫放在预约时段内，出神武门后再登景山。还想看两侧祭祀空间，可以另安排太庙和中山公园。",
+      "arrival": "从故宫官方导览所列的南侧入口前往午门。",
+      "lead": 4
+    },
+    {
+      "id": "south",
+      "label": "南段",
+      "title": "前门、御道与坛庙",
+      "accent": "#746019",
+      "time": "约 3–5 小时",
+      "stops": [
+        11,
+        14,
+        15,
+        12,
+        13
+      ],
+      "sequence": "正阳门 → 南中轴御道 → 永定门 → 选访天坛或先农坛",
+      "tip": "从前门沿轴南下，观察外城门户，再从祭天和先农两种礼制中选一处入园细看。两处都想看，建议预留更长时间。",
+      "arrival": "可从地铁前门站出发。",
+      "lead": 11
+    }
+  ],
+  "relationships": [
+    {
+      "id": "inner",
+      "label": "太庙与社稷坛",
+      "ids": [
+        6,
+        5
+      ],
+      "text": "面向南方时，东在左、西在右。太庙居东祭祖，社稷坛居西祭土谷，这组布局体现「左祖右社」。"
+    },
+    {
+      "id": "outer",
+      "label": "天坛与先农坛",
+      "ids": [
+        13,
+        12
+      ],
+      "text": "天坛在东，先农坛在西。两处坛庙隔轴呼应，分别对应祭天与祭农。"
+    }
+  ],
+  "points": [
+    {
+      "id": 1,
+      "name": "钟鼓楼",
+      "group": "civic",
+      "region": "north",
+      "side": "轴线上",
+      "coordinates": [
+        116.38964,
+        39.941022
+      ],
+      "position": "钟楼中心，代表钟鼓楼组合",
+      "coordinateSource": "osm:way/425993664",
+      "story": "鼓楼和钟楼曾共同承担报时职能，标记了中轴线北端。",
+      "tip": "钟楼和鼓楼相距很近。想登楼或看演出，先核对开放与场次。",
+      "linkLabel": "北京市钟鼓楼参观信息",
+      "link": "https://s.visitbeijing.com.cn/attraction/118156"
+    },
+    {
+      "id": 2,
+      "name": "万宁桥",
+      "group": "civic",
+      "region": "north",
+      "side": "轴线上",
+      "coordinates": [
+        116.389939,
+        39.935011
+      ],
+      "position": "桥面中心",
+      "coordinateSource": "wikidata:Q10864932",
+      "story": "石桥跨过玉河，是中轴线与大运河历史水系交会之处。",
+      "tip": "沿地安门外大街到桥头，再从前海一侧观察桥与水岸的关系。",
+      "linkLabel": "北京市文物局遗产介绍",
+      "link": "https://www.beijing.gov.cn/tsbj/sxym/202408/t20240802_3765724.html"
+    },
+    {
+      "id": 3,
+      "name": "景山",
+      "group": "palace",
+      "region": "palace",
+      "side": "轴线上",
+      "coordinates": [
+        116.390493,
+        39.923523
+      ],
+      "position": "万春亭屋顶中心",
+      "coordinateSource": "osm:way/26390235",
+      "story": "景山在故宫北侧，山顶正对宫城轴线，是辨认宫殿和对称格局的观景点。",
+      "tip": "游完故宫可从神武门出，按现场过街指引到景山南门。登顶需走台阶。",
+      "linkLabel": "畅游公园",
+      "link": "https://www.bjgyol.com.cn/"
+    },
+    {
+      "id": 4,
+      "name": "故宫",
+      "group": "palace",
+      "region": "palace",
+      "side": "轴线上",
+      "coordinates": [
+        116.390814,
+        39.915896
+      ],
+      "position": "太和殿中心",
+      "coordinateSource": "osm:way/638449347",
+      "story": "明清宫城以轴线串起主要宫门、朝殿与内廷，形成从前朝到后寝的序列。",
+      "tip": "先实名预约，从午门入场，参观结束可由神武门或东华门离场。地图标的是太和殿，入场请认准午门。",
+      "linkLabel": "故宫博物院参观导览",
+      "link": "https://www.dpm.org.cn/Visit.html"
+    },
+    {
+      "id": 5,
+      "name": "太庙",
+      "group": "rite",
+      "region": "palace",
+      "side": "轴线东侧",
+      "coordinates": [
+        116.393628,
+        39.909979
+      ],
+      "position": "太庙核心建筑区代表点",
+      "coordinateSource": "osm:way/25109939",
+      "story": "明清皇家祭祖场所，与轴线西侧的社稷坛共同体现「左祖右社」。",
+      "tip": "现在对外开放为北京市劳动人民文化宫。入场及展览购票请查文化宫须知。",
+      "linkLabel": "劳动人民文化宫购票须知",
+      "link": "https://www.bjzgh.org/ghzz/ldwhg/whgggyw/202411/20241102/j_20241102080000000174055158143316215.html"
+    },
+    {
+      "id": 6,
+      "name": "社稷坛",
+      "group": "rite",
+      "region": "palace",
+      "side": "轴线西侧",
+      "coordinates": [
+        116.388589,
+        39.909818
+      ],
+      "position": "社稷坛遗产建筑区代表点",
+      "coordinateSource": "osm:way/25109930",
+      "story": "古代祭祀土地和谷物的坛场，在皇城轴线西侧与太庙相对。",
+      "tip": "遗产位于中山公园内，参观前按「畅游公园」的中山公园信息查看入园方式。",
+      "linkLabel": "畅游公园",
+      "link": "https://www.bjgyol.com.cn/"
+    },
+    {
+      "id": 7,
+      "name": "端门",
+      "group": "palace",
+      "region": "palace",
+      "side": "轴线上",
+      "coordinates": [
+        116.391181,
+        39.909002
+      ],
+      "position": "端门城楼中心",
+      "coordinateSource": "osm:way/25097188",
+      "story": "端门在天安门和午门之间，处于由皇城向宫城过渡的礼仪序列中。",
+      "tip": "从南向北参观时可按现场引导经过。前往故宫请预留安检和步行时间。",
+      "linkLabel": "故宫博物院参观导览",
+      "link": "https://www.dpm.org.cn/Visit.html"
+    },
+    {
+      "id": 8,
+      "name": "天安门",
+      "group": "state",
+      "region": "palace",
+      "side": "轴线上",
+      "coordinates": [
+        116.391265,
+        39.907339
+      ],
+      "position": "天安门城楼中心",
+      "coordinateSource": "osm:relation/8847697",
+      "story": "位于皇城南侧，至今仍承载重要的国家礼仪功能。",
+      "tip": "登城楼请单独确认城楼预约与开放通告。只前往故宫时可按故宫导览从两侧筒子河路前往午门。",
+      "linkLabel": "天安门地区管委会",
+      "link": "https://tamgw.beijing.gov.cn/"
+    },
+    {
+      "id": 9,
+      "name": "外金水桥",
+      "group": "state",
+      "region": "palace",
+      "side": "轴线上",
+      "coordinates": [
+        116.391243,
+        39.906776
+      ],
+      "position": "七桥中的中心桥代表点",
+      "coordinateSource": "osm:relation/8850639",
+      "story": "七座桥体在天安门南侧围绕中轴展开，构成进入皇城前的礼仪空间。",
+      "tip": "抵达天安门南侧后按现场安检、开放及单向通行指引观察。",
+      "linkLabel": "天安门地区管委会",
+      "link": "https://tamgw.beijing.gov.cn/"
+    },
+    {
+      "id": 10,
+      "name": "天安门广场及建筑群",
+      "group": "state",
+      "region": "palace",
+      "side": "轴线上",
+      "coordinates": [
+        116.391425,
+        39.903197
+      ],
+      "position": "人民英雄纪念碑，代表广场及建筑群",
+      "coordinateSource": "osm:relation/8847722",
+      "story": "纪念碑位于广场中轴上，人民大会堂和中国国家博物馆分列东西两侧。",
+      "tip": "广场、纪念堂及国博适用各自的参观安排。先查广场预约办法及计划参观的场馆公告。",
+      "linkLabel": "天安门广场预约办法",
+      "link": "https://tamgw.beijing.gov.cn/zhengwugongkai/tzgg/202111/t20211119_2541156.html"
+    },
+    {
+      "id": 11,
+      "name": "正阳门",
+      "group": "civic",
+      "region": "south",
+      "side": "轴线上",
+      "coordinates": [
+        116.391618,
+        39.899184
+      ],
+      "position": "正阳门城楼中心",
+      "coordinateSource": "osm:way/25109960",
+      "story": "原为北京内城正南门，城楼与箭楼在同一轴线上。",
+      "tip": "城楼和箭楼请按各自的入场位置与预约规则安排。时间紧可先从前门一带观察外立面。",
+      "linkLabel": "北京中轴线遗产保护中心",
+      "link": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1729986/1729988/index.html"
+    },
+    {
+      "id": 12,
+      "name": "天坛",
+      "group": "rite",
+      "region": "south",
+      "side": "轴线东侧",
+      "coordinates": [
+        116.406624,
+        39.88225
+      ],
+      "position": "祈年殿中心，代表天坛",
+      "coordinateSource": "osm:way/43921139",
+      "story": "位于外城东侧的皇家祭天建筑群，与先农坛隔轴呼应。",
+      "tip": "想看祈年殿，按官方说明确认联票或园中园票，以及景点停止检票时间。",
+      "linkLabel": "天坛公园官方购票须知",
+      "link": "https://www.bjgyol.com.cn/warn.html?itemId=10123&lang=ch"
+    },
+    {
+      "id": 13,
+      "name": "先农坛",
+      "group": "rite",
+      "region": "south",
+      "side": "轴线西侧",
+      "coordinates": [
+        116.38618,
+        39.876877
+      ],
+      "position": "太岁殿中心，代表先农坛",
+      "coordinateSource": "osm:way/587608666",
+      "story": "位于外城西侧，既有祭祀建筑，也有承载亲耕礼仪的空间。",
+      "tip": "由北京古代建筑博物馆对外开放。请先通过馆方公众号预约并确认入馆时间。",
+      "linkLabel": "北京古代建筑博物馆",
+      "link": "https://www.bjxntgjg.cn/"
+    },
+    {
+      "id": 14,
+      "name": "中轴线南段道路遗存",
+      "group": "road",
+      "region": "south",
+      "side": "轴线上",
+      "coordinates": [
+        116.393068,
+        39.871961
+      ],
+      "position": "永定门北侧石板道，按公开相对距离估算",
+      "coordinateSource": "bjww:road-remains; bjskpj:100-m-north",
+      "story": "正阳门到永定门之间留有历史道路和排水设施遗存，显示这条礼仪通道如何铺设与沿用。",
+      "tip": "地图以永定门北侧遗存代表整组遗址。在公共步行区理解道路走向，按现场展示范围参观。",
+      "linkLabel": "北京市文物局遗址说明",
+      "link": "https://wwj.beijing.gov.cn/bjww/362771/362782/743928533/743928539/index.html"
+    },
+    {
+      "id": 15,
+      "name": "永定门",
+      "group": "civic",
+      "region": "south",
+      "side": "轴线上",
+      "coordinates": [
+        116.393113,
+        39.871062
+      ],
+      "position": "永定门城楼中心",
+      "coordinateSource": "osm:way/228041535",
+      "story": "原北京外城正南门，重建的城楼标记了历史中轴线南端。",
+      "tip": "可在城楼周边公共空间理解轴线终点。城楼内部开放请以现场公告为准。",
+      "linkLabel": "北京市文物局遗产介绍",
+      "link": "https://www.beijing.gov.cn/tsbj/sxym/202408/t20240802_3765724.html"
+    }
+  ],
+  "axisOrder": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    15
+  ],
+  "heritageSource": "https://wwj.beijing.gov.cn/bjww/wwjzzcslm/1737418/1738088/1742735/543394323/index.html"
+}

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="在交互地图上认识北京中轴线的15处遗产构成要素，按北段、宫苑段和南段规划游览。">
+  <meta name="author" content="ShenSiyi">
+  <meta name="theme-color" content="#f6f3ed">
+  <title>沿轴而行 · 北京中轴线旅游地图</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./assets/leaflet.js"></script>
+  <script defer src="./workspace.js"></script>
+  <script defer src="./location.js"></script>
+  <script defer src="./app.js"></script>
+  <link rel="stylesheet" href="./experience.css">
+  <link rel="stylesheet" href="./workspace.css">
+  <link rel="stylesheet" href="./location.css">
+  <script type="module" src="./experience.js"></script>
+</head>
+<body>
+  <header class="workspace-header">
+    <div class="workspace-brand">
+      <span class="seal" aria-hidden="true">中<br>軸</span>
+      <div><h1>沿轴而行</h1><p>北京中轴线旅游地图</p></div>
+    </div>
+    <nav class="workspace-nav" aria-label="内容导航">
+      <a class="workspace-tab" href="#overview" aria-current="page">首页</a>
+      <a class="workspace-tab" href="#map-section">遗产地图</a>
+      <a class="workspace-tab" href="#terrain">三维地形</a>
+      <a class="workspace-tab" href="#axis-change">时空变化</a>
+      <a class="workspace-tab" href="#routes">游览建议</a>
+      <a class="workspace-tab" href="#sources">资料来源</a>
+    </nav>
+  </header>
+
+  <div class="workspace-layout">
+    <main class="workspace-main" id="workspace-main" aria-label="当前内容">
+    <section class="frame cover-panel" id="overview" aria-labelledby="cover-title">
+      <div class="hero cover-hero">
+        <div class="hero-content">
+          <p class="eyebrow">世界文化遗产 · 北京老城</p>
+          <h2 id="cover-title">沿轴而行</h2>
+          <p class="hero-sub">北京中轴线的空间布局与游览建议</p>
+          <div class="hero-actions">
+            <a class="hero-button" href="#map-section">打开遗产地图</a>
+            <a class="hero-button hero-ghost" href="#terrain">进入三维地形</a>
+          </div>
+        </div>
+        <p class="photo-location">从景山南望故宫</p>
+      </div>
+      <div class="cover-bottom">
+        <div class="cover-history" aria-label="北京中轴线历史时间线" data-keep-view>
+          <div id="history-detail" class="history-note" aria-live="polite" hidden></div>
+          <div class="cover-dates" id="history-tabs" role="group" aria-label="选择历史节点"></div>
+        </div>
+        <p class="cover-guide">点击空白处或上下滚动切换</p>
+      </div>
+    </section>
+
+    <section class="frame map-section" id="map-section" data-content-panel aria-labelledby="map-title" hidden>
+      <header class="section-heading">
+        <div><p class="eyebrow red">BEIJING CENTRAL AXIS</p><h2 id="map-title">一张图读懂中轴线</h2></div>
+        <p class="section-note">北京老城 · 2024 年列入《世界遗产名录》<br><strong>7.8 公里</strong>中轴线 · <strong>15 处</strong>遗产构成要素</p>
+      </header>
+      <div class="map-toolbar">
+        <div class="map-views">
+          <div id="segment-buttons" class="segments" role="group" aria-label="按游览区域切换地图"></div>
+          <button type="button" id="location-open" aria-haspopup="dialog" disabled><span aria-hidden="true">◎</span> 从全国定位</button>
+        </div>
+        <label class="filter"><span>遗产类型</span><select id="category"><option value="all">全部</option></select></label>
+      </div>
+      <div class="explorer">
+        <div class="map-area">
+          <div id="map" aria-label="北京中轴线交互地图" aria-describedby="map-explainer"></div>
+          <p id="map-explainer" class="sr-only">可缩放，悬停或点按遗产标记查看实景，点击标记或名录查看详情。</p>
+          <button type="button" id="reset" class="map-reset" title="回到全线视图" aria-label="回到全线视图">全线</button>
+          <div class="north-mark" aria-hidden="true">N <span>↑</span></div>
+          <details class="legend" open>
+            <summary>图例</summary>
+            <div id="legend-items"></div>
+            <div class="legend-line"><span class="axis-key"></span>历史中轴示意</div><div class="legend-line"><span class="position-key"></span>移位引线与原点</div>
+          </details>
+          <div class="map-photo" id="map-photo" data-keep-view hidden></div>
+          <p id="map-error" class="map-error" hidden>地图资料暂时无法加载，请刷新页面。</p>
+        </div>
+        <aside class="rail" aria-label="遗产详情与名录">
+          <div class="selection" id="details" aria-live="polite"></div>
+          <div class="list-heading"><h3>遗产名录</h3><span id="count"></span></div>
+          <ul class="site-list" id="places"></ul>
+        </aside>
+      </div>
+      <div class="pair-tools"><span>看轴线两侧</span><div id="pair-buttons" class="segments" role="group" aria-label="比较两侧遗产"></div></div><p class="map-credit">点位为遗产代表位置。轴线表达历史空间关系，实际步行请按地图道路、开放入口和现场引导。底图范围限于北京老城周边。悬停或点按遗产标记预览实景，点击照片阅读解说或放大。 <span id="map-author"></span> · <a href="#sources">地图与数据来源</a></p>
+    </section>
+
+    <section class="terrain-section" id="terrain" hidden aria-labelledby="terrain-title">
+      <div class="frame" data-content-panel>
+        <header class="section-heading">
+          <div><h2 id="terrain-title">从空中看老城</h2><p class="feature-sub">旋转三维地形，观察中轴、湖泊和景山的相对位置。</p></div>
+          <p class="section-note elevation-range" id="elevation-range"></p>
+        </header>
+        <div class="terrain-layout">
+          <div class="terrain-viewport">
+            <div id="terrain-live" class="terrain-live">
+              <canvas id="terrain-canvas" tabindex="0" aria-label="北京老城三维高程图。可拖动旋转，或用方向键调整视角。"></canvas>
+              <div class="terrain-actions" role="group" aria-label="三维视角">
+                <button type="button" id="terrain-top">俯视</button>
+                <button type="button" id="terrain-reset">斜视</button>
+                <button type="button" id="terrain-play" aria-pressed="false">沿线巡览</button>
+                <button type="button" id="terrain-intro-replay">重播入场</button>
+              </div>
+              <p class="view-hint">拖动或使用方向键旋转</p>
+            </div>
+            <div class="terrain-intro" id="terrain-intro" role="group" aria-label="从地球到北京老城的入场动画" hidden>
+              <video id="terrain-intro-video" preload="none" muted playsinline disablepictureinpicture aria-hidden="true" poster="./assets/terrain-fly-in.webp">
+                <source src="./assets/terrain-fly-in.mp4" type="video/mp4">
+              </video>
+              <div class="terrain-intro-info">
+                <p id="terrain-intro-place">地球全景</p>
+                <div class="terrain-intro-progress" aria-hidden="true"><span></span></div>
+                <p class="terrain-intro-credit">NASA Earth Observatory · 2004</p>
+              </div>
+              <button type="button" id="terrain-intro-skip">跳过入场</button>
+            </div>
+            <p class="terrain-failure" id="terrain-status" role="status" hidden></p>
+          </div>
+          <div class="terrain-inspector">
+            <div id="terrain-stop" aria-live="polite"></div>
+            <label class="terrain-slider" for="terrain-exaggerate">
+              <span>高程夸张 <output id="terrain-exaggeration">×12</output></span>
+              <input id="terrain-exaggerate" type="range" min="1" max="24" value="12">
+            </label>
+            <div class="terrain-places" id="terrain-places" aria-label="沿线地标"></div>
+          </div>
+        </div>
+        <div class="profile">
+          <div class="profile-head"><h3>沿轴地表高程</h3><p>横向是沿历史轴线的图示距离，纵向以米为单位。剖线用于看地形起伏。</p></div>
+          <canvas id="terrain-profile" aria-label="北起钟鼓楼、南至永定门的沿轴高程剖面。"></canvas>
+        </div>
+        <p class="terrain-credit">高程来自 Mapzen / AWS Terrain Tiles，水系来自 OpenStreetMap。三维视图夸张垂向起伏，地形数据用于区域观察。<a href="#sources">数据和渲染说明</a></p>
+      </div>
+    </section>
+
+    <section class="frame change-panel" id="axis-change" aria-labelledby="change-title" data-content-panel hidden>
+      <header class="section-heading">
+        <div><h2 id="change-title">中轴线怎样向南延伸</h2><p class="feature-sub">在同一张底图上，比较三个时期的轴线范围。</p></div>
+      </header>
+      <div class="segments change-dates" id="change-dates" role="group" aria-label="切换时期"></div>
+      <div class="change-layout">
+        <div class="change-map-box">
+          <div id="change-map" aria-label="北京中轴线空间变化示意地图"></div>
+          <div class="north-mark" aria-hidden="true">N <span>↑</span></div>
+          <div class="change-legend" id="change-legend" aria-label="地图图例"></div>
+        </div>
+        <aside id="change-detail" class="change-detail" aria-live="polite"></aside>
+      </div>
+      <p class="map-credit">底图与定位点采用现状数据。历史线段用于示意南北端点和延展关系。<a href="#sources">查看资料</a></p>
+    </section>
+
+
+    <section class="route-section" id="routes" hidden aria-labelledby="route-title">
+      <div class="frame" data-content-panel>
+        <header class="section-heading route-intro"><div><p class="eyebrow red">VISIT PLANNER</p><h2 id="route-title">分三段走，北京不赶路</h2></div><p class="section-note">按兴趣选一段。所列时长为游览预留建议，<br>请在出发前确认开放、预约与入口。</p></header>
+        <div id="route-overview">
+        <div class="route-grid" id="route-cards"></div>
+        <div id="route-practice" class="route-practice"></div>
+        <div class="route-foot"><p><strong>故宫预约优先</strong>　从午门进，出神武门再去景山。想同时游览天安门广场或城楼，先核对各处的入场规则。</p><a href="https://www.dpm.org.cn/Visit.html" target="_blank" rel="noopener">故宫官方导览</a></div>
+        </div>
+        <section id="route-result" class="route-result" aria-labelledby="route-result-title" hidden>
+          <header class="route-result-head">
+            <div><p class="eyebrow red">游览建议</p><h2 id="route-result-title" tabindex="-1"></h2><p id="route-result-summary"></p></div>
+            <div class="route-result-controls">
+              <div id="route-chips" role="group" aria-label="切换游览分段"></div>
+              <button id="route-close" type="button">退出查看</button>
+            </div>
+          </header>
+          <div class="route-result-grid">
+            <div class="route-map-box">
+              <div id="route-map" aria-label="本段游览点位地图"></div>
+              <div class="north-mark" aria-hidden="true">N <span>↑</span></div>
+            </div>
+            <div class="route-stop-panel">
+              <h3>本段地标</h3>
+              <div id="route-result-stops" class="route-stops"></div>
+              <div id="route-stop-detail" aria-live="polite"></div>
+            </div>
+          </div>
+          <p class="map-credit">编号表示建议参观顺序，虚线表示历史中轴。带引线的编号指向实际位置。实际步行以现场入口与通行指引为准。</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="frame sources" id="sources" data-content-panel aria-labelledby="sources-title" hidden>
+      <h2 id="sources-title">地图来源与制作说明</h2>
+      <p>遗产名称、分类和格局依据 2024 年世界遗产资料。现代底图采用老城局部 OpenStreetMap 道路、水系、绿地，坐标采用 WGS84，网页采用 Web Mercator；本图用于位置浏览，距离由比例尺表达。制作于 2026 年 12 月。</p>
+      <ul>
+        <li><a href="https://wwj.beijing.gov.cn/bjww/362690/2024zjjd/436466078/index.html">北京市文物局《北京中轴线保护管理规划（2022–2035 年）》解读</a></li>
+        <li><a href="https://whc.unesco.org/en/list/1714/maps">UNESCO 世界遗产中心 · 2024 年遗产图</a></li>
+        <li><a href="https://www.beijing.gov.cn/renwen/zt/cjyjc/ldzn/xltj/202501/t20250117_3992066.html">北京市文化和旅游局 · 2025 年中轴线游学线路</a></li>
+        <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap 贡献者 · ODbL 1.0</a> · <a href="./data/old-beijing.geojson" download>下载本图底图数据</a> · <a href="https://beijing.tianditu.gov.cn/bzdt/">天地图北京 · 官方标准地图对照</a></li>
+        <li>空间定位的全国、市域图幅来自<a href="https://beijing.tianditu.gov.cn/bzdt/">天地图北京标准地图服务</a>，使用完整图幅，审图号见各阶段。老城与中轴线阶段沿用遗产地图本地底图。</li>
+        <li><a href="https://registry.opendata.aws/terrain-tiles/">Mapzen / AWS Terrain Tiles 高程数据</a> · <a href="./data/terrain.json" download>下载本项目高程网格</a>。以 Terrarium 格式解码后重采样为 WGS84 网格。图上轴线与点位沿用二维地图。</li>
+        <li><a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/#august">NASA Earth Observatory · Blue Marble Next Generation</a>。三维入场使用 2004 年 8 月全球遥感合成影像渲染地球，再切换到北京老城高程网格。</li>
+        <li><a href="./data/axis-change.json" download>时空变化阶段与史料</a>。历史端点按现状地标定位。</li>
+        <li><a href="./data/point-photos.json" download>地图预览照片出处</a>。外金水桥和南段道路遗存展示周边取景，图上注明。</li>
+        <li><a href="./data/experience.json" download>实景、档案和时间节点的来源表</a>。照片在各图下列出作者与许可，网页版本经过缩放、格式转换或裁切。</li>
+
+        <li><a href="https://commons.wikimedia.org/wiki/File:Forbidden_City_(20240627).jpg">封面及故宫照片 CNHowey，《Forbidden City (20240627)》</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · 缩小尺寸并经网页裁切</li>
+      </ul>
+      <div class="source-stack">
+        <h3>技术栈</h3>
+        <p>界面使用 HTML、CSS 和原生 JavaScript。遗产地图使用 Leaflet 和本地 GeoJSON，三维地形与高程剖面使用 Canvas 2D 绘制。Python 静态服务器提供本地页面和数据。</p>
+        <p id="author">中国科学院大学《现代地图学》课程实践</p>
+      </div>
+    </section>
+    </main>
+  </div>
+  <dialog class="location-dialog" id="location-dialog" aria-labelledby="location-title">
+    <div class="location-panel">
+      <header class="location-header">
+        <h2 id="location-title">从全国定位</h2>
+        <button type="button" id="location-close">关闭 <span aria-hidden="true">×</span></button>
+      </header>
+      <div class="location-steps" role="group" aria-label="选择地图尺度">
+        <button type="button" data-location-step="0">中国</button>
+        <button type="button" data-location-step="1">北京市</button>
+        <button type="button" data-location-step="2">北京老城</button>
+        <button type="button" data-location-step="3">中轴线</button>
+      </div>
+      <div class="location-viewport">
+        <div class="location-sheet" data-location-scene>
+          <img src="./assets/location-china.jpg" width="800" height="604" alt="中国标准地图，含图例及南海诸岛附图">
+          <span class="location-marker location-marker-china" aria-hidden="true"><span>北京</span></span>
+        </div>
+        <div class="location-sheet" data-location-scene hidden>
+          <img src="./assets/location-beijing.jpg" width="800" height="669" alt="北京市行政区域界线基础地理底图，全市">
+          <span class="location-marker location-marker-beijing" aria-hidden="true"><span>北京老城</span></span>
+        </div>
+        <div class="location-city" data-location-scene hidden>
+          <div id="location-city-map" role="img" aria-label="北京老城及历史中轴线示意图"></div>
+          <div class="north-mark" aria-hidden="true">N <span>↑</span></div>
+        </div>
+      </div>
+      <div class="location-caption">
+        <p id="location-description" aria-live="polite"></p>
+        <a id="location-credit" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <footer class="location-controls">
+        <button type="button" id="location-toggle">播放</button>
+        <button type="button" id="location-terrain">查看三维地形</button>
+        <button type="button" id="location-skip">跳到遗产地图</button>
+      </footer>
+    </div>
+  </dialog>
+  <dialog class="site-photo-dialog" id="site-photo-dialog" aria-labelledby="site-photo-title">
+    <header class="site-photo-header">
+      <div><p id="site-photo-kicker"></p><h2 id="site-photo-title"></h2></div>
+      <div class="site-photo-actions">
+        <button type="button" id="site-photo-zoom">放大照片</button>
+        <button type="button" id="site-photo-close" autofocus>关闭</button>
+      </div>
+    </header>
+    <div class="site-photo-layout">
+      <figure>
+        <button type="button" id="site-photo-image-button" aria-label="放大照片"><img id="site-photo-image" alt=""></button>
+        <figcaption id="site-photo-credit"></figcaption>
+      </figure>
+      <div id="site-photo-copy" class="site-photo-copy"></div>
+    </div>
+    <div id="site-photo-choices" class="site-photo-choices" role="group" aria-label="选择此点位的照片" hidden></div>
+  </dialog>
+</body>
+</html>
+
+
+
+
+
+

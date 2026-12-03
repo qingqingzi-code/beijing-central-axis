@@ -1,0 +1,173 @@
+{
+  "photos": [
+    {
+      "id": "drum",
+      "point": 1,
+      "title": "从钟楼看鼓楼",
+      "kicker": "北端 · 城市报时",
+      "year": "2023",
+      "file": "Beijing Drum Tower.jpg",
+      "credit": "Toadspike",
+      "license": "by-sa",
+      "story": "从钟楼向南看，鼓楼屋顶和两楼之间的空间一览无余。可以先辨认报时建筑，再沿中轴往万宁桥走。",
+      "asset": "photo-drum.webp",
+      "thumb": "thumb-drum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Beijing_Drum_Tower.jpg"
+    },
+    {
+      "id": "bridge",
+      "point": 2,
+      "title": "桥下是玉河",
+      "kicker": "北段 · 万宁桥",
+      "year": "2021",
+      "file": "Wanning Bridge from the west (20211008150518).jpg",
+      "credit": "N509FZ",
+      "license": "by-sa",
+      "story": "从西侧的水岸看石桥，桥上的南北道路与桥下的水道在这里相交。",
+      "asset": "photo-bridge.webp",
+      "thumb": "thumb-bridge.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Wanning_Bridge_from_the_west_(20211008150518).jpg"
+    },
+    {
+      "id": "palace",
+      "point": 4,
+      "title": "从景山南望宫城",
+      "kicker": "宫苑段 · 故宫",
+      "year": "2024",
+      "file": "Forbidden City (20240627).jpg",
+      "credit": "CNHowey",
+      "license": "by-sa",
+      "story": "沿中央一列屋顶看过去，可以辨认宫殿和院落向南排列。相同的方向在遗产地图上也能看到。",
+      "asset": "forbidden-city.webp",
+      "thumb": "thumb-palace.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Forbidden_City_(20240627).jpg"
+    },
+    {
+      "id": "qianmen",
+      "point": 11,
+      "title": "回望内城南门",
+      "kicker": "南段 · 正阳门",
+      "year": "2006",
+      "file": "Zhengyangmen.jpg",
+      "credit": "Fred Feng",
+      "license": "public-domain",
+      "story": "这张照片记录了正阳门城楼。游览时可以对照城楼和位于更南面的箭楼，理解这组城门的布局。",
+      "asset": "photo-qianmen.webp",
+      "thumb": "thumb-qianmen.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhengyangmen.jpg"
+    },
+    {
+      "id": "heaven",
+      "point": 12,
+      "title": "暮色中的祈年殿",
+      "kicker": "南段 · 天坛",
+      "year": "2024",
+      "file": "Beijing - Hall of Prayer for Good Harvests at the Temple of Heaven.jpg",
+      "credit": "Marek Śliwecki",
+      "license": "by-sa",
+      "story": "祈年殿位于轴线东侧的天坛内。将它与西侧的先农坛一起定位，能看出两处祭祀空间如何分列。",
+      "asset": "photo-heaven.webp",
+      "thumb": "thumb-heaven.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Beijing_-_Hall_of_Prayer_for_Good_Harvests_at_the_Temple_of_Heaven.jpg"
+    },
+    {
+      "id": "yongding",
+      "point": 15,
+      "title": "外城南端的城楼",
+      "kicker": "南端 · 永定门",
+      "year": "2024",
+      "file": "永定门 2024-10-11.jpg",
+      "credit": "xiquinhosilva",
+      "license": "by",
+      "story": "永定门城楼标记了中轴线的南端。到城楼周边可以向北回看轴线，也可观察护城河与城门的相对位置。",
+      "asset": "photo-yongding.webp",
+      "thumb": "thumb-yongding.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%B8%E5%AE%9A%E9%97%A8_2024-10-11.jpg"
+    },
+    {
+      "id": "yongding-2009",
+      "point": 15,
+      "title": "永定门与南广场",
+      "kicker": "档案对照 · 永定门",
+      "year": "2009",
+      "file": "Yongdinggate.jpg",
+      "credit": "Charlie fong",
+      "license": "public-domain",
+      "story": "这张照片从南侧记录了永定门及其前方空间。切换到 2024 年照片，可对照不同年代和取景位置所呈现的城楼。",
+      "asset": "photo-yongding-2009.webp",
+      "thumb": "thumb-yongding-2009.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yongdinggate.jpg"
+    }
+  ],
+  "events": [
+    {
+      "year": "1267",
+      "title": "元大都始建",
+      "story": "今鼓楼附近是当时规划城市中心的区域。万宁桥一带适合观察道路与水系如何共同组织老城。",
+      "point": 2,
+      "source": "https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/zxzt/wsghs/2021dyj/d3j/202102/t20210203_2252076.html"
+    },
+    {
+      "year": "1420",
+      "title": "宫城确定明代格局",
+      "story": "紫禁城建成，宫门与主要殿宇沿轴排列。沿今天的午门至神武门参观，可观察宫城空间如何层层展开。",
+      "point": 4,
+      "source": "https://wwj.beijing.gov.cn/bjww/362760/362770/325857082/"
+    },
+    {
+      "year": "1553",
+      "title": "中轴向南延伸",
+      "story": "明代外城开始修建，轴线的南端延伸至永定门。天坛与先农坛分列南段两侧。",
+      "point": 15,
+      "source": "https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/zxzt/wsghs/2021dyj/d3j/202102/t20210203_2252076.html"
+    },
+    {
+      "year": "20 世纪",
+      "title": "礼仪空间逐步向公众开放",
+      "story": "民国时期天安门周边拓开东西通道，老城的公共交通和广场空间逐渐改变。今天仍能在长安街与中轴交会处观察这一格局。",
+      "point": 10,
+      "source": "https://wwj.beijing.gov.cn/bjww/362760/362770/436163765/index.html"
+    },
+    {
+      "year": "2024",
+      "title": "北京中轴线列入世界遗产",
+      "story": "钟鼓楼至永定门的 15 处遗产被作为一组建筑与遗址列入名录。沿线访察同时涵盖城市管理、宫苑、祭祀和国家礼仪。",
+      "point": 1,
+      "source": "https://whc.unesco.org/en/list/1714/"
+    }
+  ],
+  "tours": {
+    "north": {
+      "start": "什刹海站或钟鼓楼一带",
+      "essential": "万宁桥和前海东岸衔接最顺，想登楼可单独预留时间。",
+      "alternate": "若登楼场次已满，可先看钟鼓楼外观，再走万宁桥与前海。",
+      "steps": [
+        1,
+        2
+      ]
+    },
+    "palace": {
+      "start": "午门 · 从故宫官方导览指定入口前往",
+      "essential": "先按预约时段入故宫，北出神武门后看景山。太庙与社稷坛适合另择半天比较。",
+      "alternate": "故宫未约到票时，可改走景山与中山公园，先确认各自当日入园要求。",
+      "steps": [
+        4,
+        3,
+        5,
+        6
+      ]
+    },
+    "south": {
+      "start": "前门站或正阳门一带",
+      "essential": "由前门向南读内城、御道和外城。坛庙优先选一处：天坛看祭天，先农坛看亲耕。",
+      "alternate": "时间紧可选正阳门外观与南中轴公共步行区，再择天坛或先农坛之一。",
+      "steps": [
+        11,
+        14,
+        15,
+        12,
+        13
+      ]
+    }
+  }
+}
